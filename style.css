@@ -1,0 +1,74 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    box-sizing: border-box; /* Includes padding in the element's total width and height */
+    resize: vertical; /* Allows user to resize vertically */
+}
+
+button#get-quote-btn {
+    background-color: #4CAF50; /* Green */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease;
+}
+
+button#get-quote-btn:hover {
+    background-color: #45a049;
+}
+
+#quote-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e8f5e9; /* Light Green */
+    border-left: 5px solid #4CAF50;
+    border-radius: 8px;
+    min-height: 50px; /* Ensures the box has a minimum size */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+}
+
+#quote-display {
+    font-style: italic;
+    color: #388e3c; /* Darker Green */
+    font-size: 1.1em;
+}
